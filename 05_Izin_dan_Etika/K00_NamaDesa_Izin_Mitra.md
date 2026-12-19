@@ -7,7 +7,7 @@ Saya, Muhammad Rafkan, selaku Kepala Desa Sindang Sari, memberikan izin kepada k
 | Tujuan | Membuat alat monitoring ph dan kelembapan tanah berbasis IOT |
 | Lokasi dan periode | Kelompok Tani desa sindang sari periode September - Desember 2026 |
 | Kegiatan yang diizinkan | Melakukan pengambilan sampel tanah pada lahan kelompok tani desa sindang sari |
-| Penanggung jawab mitra | Muhamma Rafkan |
+| Penanggung jawab mitra | Muhammad Rafkan |
 
 Kelompok mengikuti batas izin di atas dan meminta persetujuan tertulis warga untuk penggunaan data atau foto mereka.
 
