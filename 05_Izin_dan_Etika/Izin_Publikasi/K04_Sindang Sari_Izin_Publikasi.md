@@ -18,6 +18,6 @@ Ketentuan penyamaran nama, wajah atau suara — tidak perlu disamarkan untuk dok
 
 Desa Sindang Sari, 18 November 2026
 
-| *Pemberi persetujuan* | *Pemberi persetujuan* | *Perwakilan kelompok* |
-| :---: | :---: | :---: |
-| [gambar TTD]<br>**Muhammad Rafkan**<br>Kepala Desa Sindang Sari | [gambar TTD]<br>**Suwondo**<br>Ketua Kelompok Tani | [gambar TTD]<br>**Gede Valendra** |
+| *Telah ditandatangani*<br>**Muhammad Rafkan**<br>Kepala Desa Sindang Sari | *Telah ditandatangani*<br>**Suwondo**<br>Ketua Kelompok Tani | *Telah ditandatangani*<br>**Gede Valendra** |
+
+> *Catatan: Demi menjaga keamanan data pribadi dan mencegah penyalahgunaan, gambar tanda tangan tidak ditampilkan pada berkas Markdown ini. Tanda tangan asli sudah dicantumkan pada berkas `K04_Sindang Sari_Izin_Publikasi1.pdf` dan `K04_Sindang Sari_Izin_Publikasi2.pdf` di folder yang sama.*
