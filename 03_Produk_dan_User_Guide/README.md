@@ -1,13 +1,10 @@
 # Produk dan panduan pengguna
 
-Letakkan produk di sini atau cantumkan alamat repositori publik pada tabel berikut. Lengkapi [draf User Guide](K00_NamaDesa_User_Guide.md) sesuai cara mitra menggunakan produk.
-
 | Komponen | Isian |
 | --- | --- |
-| Produk dan versi | [nama dan versi yang diserahkan] |
-| Lokasi produk atau kode sumber | [jalur berkas atau URL] |
-| Akses produk | [URL aplikasi atau cara membuka produk] |
-| Petunjuk instalasi jika diperlukan | [prasyarat dan langkah instalasi] |
-| Video demonstrasi | [URL publik] |
+| Produk | Alat monitoring ph dan kelembapan tanah berbasis IOT |
+| Lokasi produk atau kode sumber | [Lihat repositori kode sumber](https://github.com/KelompokTaniSindangSari/SensorKelembapanPhTanah_Kelompok_4) |
+| Video Panduan | [Tonton video panduan](https://www.youtube.com/watch?v=ikh0YlloQ6w) |
+| Video demonstrasi | [Tonton video demonstrasi](https://www.youtube.com/watch?v=L8M1Mrzhoro) |
 
-Gunakan data contoh untuk demonstrasi. Jangan sertakan kredensial atau berkas konfigurasi rahasia.
+
