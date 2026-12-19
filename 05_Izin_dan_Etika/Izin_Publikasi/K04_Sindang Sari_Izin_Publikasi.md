@@ -1,25 +1,23 @@
 # Persetujuan penggunaan dan publikasi data atau dokumentasi
 
-**Proyek [judul] · Kelompok [nomor] · Desa [nama]**
+*Proyek Sistem Monitoring pH dan Kelembaban Tanah Terhadap Fisiologis Pertumbuhan Tanaman Pada Lahan Kelompok Tani Desa Sindang Sari · Kelompok 04 · Desa Sindang Sari*
 
-Saya, [nama], telah menerima penjelasan dari [nama perwakilan kelompok] mengenai tujuan [tujuan], materi yang akan digunakan [uraian spesifik], serta jangka waktu penggunaan [periode]. Saya memahami bahwa materi yang diterbitkan secara publik dapat dilihat dan disalin oleh orang lain.
+Saya, Muhammad Rafkan dan Suwondo, telah menerima penjelasan dari Hafidz Raihan Putra Anfa mengenai tujuan publikasi artikel media massa, materi yang akan digunakan, serta jangka waktu penggunaan. Saya memahami bahwa materi yang diterbitkan secara publik dapat dilihat dan disalin oleh orang lain.
 
 Saya menandai pilihan saya untuk setiap jenis materi. Kolom yang tidak disetujui tidak boleh digunakan. Tuliskan kanal yang disetujui secara spesifik.
 
-| Materi | Penggunaan dalam kegiatan atau laporan internal (ya/tidak) | Publikasi (ya/tidak) | Kanal yang disetujui dan batasan |
-| --- | --- | --- | --- |
-| Data [jenis] | [isi] | [isi] | [isi] |
-| Foto [uraian] | [isi] | [isi] | [isi] |
-| Rekaman video atau suara [uraian] | [isi] | [isi] | [isi] |
+| *Materi* | *Penggunaan dalam kegiatan atau laporan internal (ya/tidak)* | *Publikasi (ya/tidak)* | *Kanal yang disetujui dan batasan* |
+| :--- | :---: | :---: | :--- |
+| Data pengukuran pH dan kelembapan tanah serta hasil wawancara mitra | ya | ya | media massa (kompasiana)|
+| Foto kegiatan Survey dan lahan mitra | ya | ya |  media massa (Kompasiana)|
+| Rekaman video atau suara demonstrasi dan panduan penggunaan alat | ya | ya | YouTube|
 
-Kanal yang dapat dipilih meliputi GitHub publik, YouTube, media massa dan artikel ilmiah.
+Ketentuan penyamaran nama, wajah atau suara — tidak perlu disamarkan untuk dokumentasi kegiatan yang telah disetujui.
 
-Ketentuan penyamaran nama, wajah atau suara — [isi].
 
-Saya memberikan pilihan ini secara sukarela. Saya dapat menghubungi [kanal resmi] untuk bertanya atau meminta perubahan penggunaan materi.
 
-[Tempat, tanggal]
+Desa Sindang Sari, 18 November 2026
 
-| Pemberi persetujuan | Perwakilan kelompok |
-| --- | --- |
-| [tanda tangan dan nama] | [tanda tangan dan nama] |
+| *Pemberi persetujuan* | *Pemberi persetujuan* | *Perwakilan kelompok* |
+| :---: | :---: | :---: |
+| [gambar TTD]<br>**Muhammad Rafkan**<br>Kepala Desa Sindang Sari | [gambar TTD]<br>**Suwondo**<br>Ketua Kelompok Tani | [gambar TTD]<br>**Gede Valendra** |
