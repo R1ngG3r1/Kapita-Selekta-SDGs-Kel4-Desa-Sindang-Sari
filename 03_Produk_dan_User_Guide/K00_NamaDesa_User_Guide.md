@@ -1,6 +1,6 @@
 # Panduan penggunaan alat monitoring pH dan kelembapan tanah berbasis IOT
 
-**Desa Sindanf Sari · Versi final · 19 Desember 2026 **
+**Desa Sindang Sari · Versi final · 19 Desember 2026 **
 
 Panduan ini membantu kelompok tani desa sindang sari melakukan monitoring kualitas tanah menggunakan alat monitoring pH dan kelembapan tanah berbasis IOT.
 
