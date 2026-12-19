@@ -10,6 +10,4 @@ Ganti setiap isian dengan URL lengkap yang dapat dibuka tanpa masuk akun. Jika a
 | Video demonstrasi produk | https://www.youtube.com/watch?v=L8M1Mrzhoro | Aktif, 19 Desember 2026|
 | Video panduan penggunaan | https://www.youtube.com/watch?v=ikh0YlloQ6w | Aktif, 19 Desember 2026|
 | Artikel media massa | https://www.kompasiana.com/hafidz789/6ae15a8aed641557ee013485/mahasiswa-itera-kembangkan-sensor-iot-di-desa-sindang-sari | Aktif, 19 Desember 2026|
-| Artikel ilmiah (opsional) | [URL jika tersedia] | [isi] |
-
-
+| Artikel ilmiah (opsional) | https://zenodo.org/records/25420090 | Aktif, 19 Desember 2026 |
