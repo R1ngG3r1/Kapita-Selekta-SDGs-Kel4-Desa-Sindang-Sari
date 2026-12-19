@@ -14,7 +14,7 @@ Pihak penyerah menyerahkan dan pihak penerima menerima komponen yang tercatat di
 | No | Nama Barang | Jumlah |
 | :---: | :--- | :---: |
 | 1 | Alat sensor kelembapan dan ph tanah berbasis IOT | 1 |
-| 2 | Alat senor tanah 4 in one | [isi] |
+| 2 | Alat senor tanah 4 in one | 1 |
 | 3 | Kertas lakmus | 1 |
 | 4 | Akun google mail | 1 |
 | 5 | Akun github | 1 |
