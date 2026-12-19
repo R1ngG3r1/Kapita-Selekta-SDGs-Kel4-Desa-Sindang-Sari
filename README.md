@@ -13,11 +13,11 @@ Ketua kelompok mengirimkan satu tautan folder GitHub publik yang memuat berkas k
 
 | Keterangan | Isian |
 | --- | --- |
-| Kelompok dan kelas | [nomor kelompok] · [kelas] |
-| Desa mitra | [desa, kecamatan, kabupaten] |
-| Judul proyek | [judul] |
-| Produk | [nama dan fungsi utama] |
-| Ketua dan anggota | [nama ketua] · [nama anggota] |
+| Kelompok dan kelas | 04 · Kapita Selekta RB |
+| Desa mitra | Sindang Sari, Tanjung Bintang, Lampung Selatan |
+| Judul proyek | Sistem Monitoring pH dan Kelembaban Tanah Terhadap Fisiologis Pertumbuhan Tanaman  Pada Lahan Kelompok Tani Desa Sindang Sari |
+| Produk | Alat Monitoring Ph dan kelembapan tanah berbasis IOT. berfungsi untuk memonitoring ph dan kelembapan tanah pada lahan kelompok tani desa sindang sari, pengolahan data dilakukan pada platform bylnk|
+| Ketua dan anggota | Gede Valendra (124140142) · Hafidz Raihan Putra Anfa (124140108) · Syehabudin (124140102) · M. Ikhrom Azhar Al Muizzu (124140023) · Govin Kurniawansyah (124140025) · Fauzan Habib Pratama (124140017)|
 
 ## Daftar berkas kelompok
 
