@@ -2,35 +2,28 @@
 
 **Proyek SDGs Desa · Kapita Selekta · Institut Teknologi Sumatera**
 
-Pada [hari, tanggal] di [tempat], kedua pihak berikut melaksanakan serah terima produk [nama produk] untuk Desa [nama desa].
+Pada hari Minggu, 22 November 2026] di Rumah ketua kelompok tani desa Sindang Sari bapak suwondo, kedua pihak berikut melaksanakan serah terima produk Alat monitoring ph dan kelembapan tanah untuk kelompok tani desa sindang sari.
 
 | Pihak | Nama | Kedudukan |
 | --- | --- | --- |
-| Penyerah | [nama] | Ketua kelompok [nomor] |
-| Penerima | [nama] | [jabatan] Desa [nama desa] |
+| Penyerah | Gede Valendra | Ketua kelompok 04 |
+| Penerima | Suwondo | Ketua kelompok tani Desa Sindang Sari |
 
 Pihak penyerah menyerahkan dan pihak penerima menerima komponen yang tercatat di bawah ini sesuai kondisi saat pemeriksaan bersama.
 
-| Komponen | Versi, jumlah atau lokasi | Kondisi dan catatan |
-| --- | --- | --- |
-| [produk] | [isi] | [hasil uji fungsi] |
-| Panduan pengguna | [isi] | [isi] |
-| [akses pengelolaan atau komponen lain] | [cara penyerahan tanpa kata sandi] | [isi] |
-
-## Rencana hosting dan pemeliharaan
-
-| Aspek | Kesepakatan kedua pihak |
-| --- | --- |
-| Layanan hosting dan alamat produk | [layanan, URL atau alasan jika berjalan secara lokal] |
-| Masa aktif, biaya dan perpanjangan | [periode, pembiayaan dan pihak yang memperpanjang] |
-| Penanggung jawab dari mitra desa | [nama, jabatan dan kanal dinas] |
-| Pemeliharaan dan pencadangan | [tugas, pelaksana dan jadwal] |
-| Tindak lanjut | [kendala, penanggung jawab dan target penyelesaian] |
+| No | Nama Barang | Jumlah |
+| :---: | :--- | :---: |
+| 1 | Alat sensor kelembapan dan ph tanah berbasis IOT | 1 |
+| 2 | Alat senor tanah 4 in one | [isi] |
+| 3 | Kertas lakmus | 1 |
+| 4 | Akun google mail | 1 |
+| 5 | Akun github | 1 |
+| 6 | Akun bylnk | 1 |
 
 Berita acara ini dibuat sebagai bukti serah terima sesuai rincian dan kesepakatan di atas.
 
 | Yang menyerahkan | Yang menerima |
 | --- | --- |
-| Ketua kelompok [nomor] | Perwakilan Desa [nama desa] |
+| Ketua kelompok 04 | Perwakilan Desa Sindang Sari |
 | [tanda tangan] | [tanda tangan mitra desa] |
-| [nama lengkap] | [nama lengkap dan jabatan] |
+| Gede Valendra | Suwondo, Ketua kelompok tani desa sindang sari |
