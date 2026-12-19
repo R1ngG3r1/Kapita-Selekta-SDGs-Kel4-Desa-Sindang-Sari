@@ -11,7 +11,7 @@ Saya, Muhammad Rafkan, selaku Kepala Desa Sindang Sari, memberikan izin kepada k
 
 Kelompok mengikuti batas izin di atas dan meminta persetujuan tertulis warga untuk penggunaan data atau foto mereka.
 
-[Balai Desa sindang sari, ]
+[Balai Desa sindang sari, 17 September 2026 ]
 
 Pemberi izin dari pihak desa
 
