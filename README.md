@@ -22,5 +22,5 @@
 | [05 · Izin dan etika](05_Izin_dan_Etika/) | Izin mitra, izin publikasi data/foto, pernyataan orisinalitas dan pengungkapan penggunaan AI |
 | [06 · Presentasi akhir](06_Presentasi_Akhir/) | Slide yang digunakan saat presentasi akhir |
 | [07 · Tautan luaran](07_Tautan_Luaran/) | Tautan publik produk, video demonstrasi, artikel media massa dan artikel ilmiah jika tersedia |
-
+| Repositori GitHub | https://github.com/R1ngG3r1/Kapita-Selekta-SDGs-Kel4-Desa-Sindang-Sari |
 
