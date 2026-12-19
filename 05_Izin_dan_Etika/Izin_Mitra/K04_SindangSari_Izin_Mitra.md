@@ -11,10 +11,12 @@ Saya, Muhammad Rafkan, selaku Kepala Desa Sindang Sari, memberikan izin kepada k
 
 Kelompok mengikuti batas izin di atas dan meminta persetujuan tertulis warga untuk penggunaan data atau foto mereka.
 
-[Balai Desa sindang sari, 17 September 2026 ]
+Balai Desa Sindang Sari, 17 September 2026
 
 Pemberi izin dari pihak desa
 
-[Tanda tangan]
+*Telah ditandatangani*
 
-Muhammad Rafkan, Kepala Desa Sindang Sari
+**Muhammad Rafkan**, Kepala Desa Sindang Sari
+
+> *Catatan: Demi menjaga keamanan data pribadi dan mencegah penyalahgunaan di repositori publik, gambar tanda tangan tidak ditampilkan pada berkas Markdown ini. Dokumen fisik asli yang telah ditandatangani sudah diserahkan kepada pihak terkait, sehingga arsip yang tersimpan saat ini hanya berupa dokumentasi foto dan tidak tersedia dalam bentuk berkas pindaian PDF lengkap.*
