@@ -25,5 +25,7 @@ Berita acara ini dibuat sebagai bukti serah terima sesuai rincian dan kesepakata
 | Yang menyerahkan | Yang menerima |
 | --- | --- |
 | Ketua kelompok 04 | Perwakilan Desa Sindang Sari |
-| [tanda tangan] | [tanda tangan mitra desa] |
+| *Telah ditandatangani* | *Telah ditandatangani* |
 | Gede Valendra | Suwondo, Ketua kelompok tani desa sindang sari |
+
+> *Catatan: Demi menjaga keamanan data pribadi dan mencegah penyalahgunaan di repositori publik, gambar tanda tangan tidak ditampilkan pada berkas Markdown ini. Tanda tangan asli sudah dicantumkan pada berkas `K04_SindangSari_BAST.pdf` di folder yang sama.*
