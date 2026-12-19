@@ -6,10 +6,10 @@ Ganti setiap isian dengan URL lengkap yang dapat dibuka tanpa masuk akun. Jika a
 
 | Luaran | URL publik | Status dan tanggal pemeriksaan |
 | --- | --- | --- |
-| Folder GitHub kelompok | [URL] | [isi] |
-| Produk atau repositori | [URL] | [isi] |
-| Video demonstrasi produk | [URL] | [isi] |
+| Produk atau repositori | https://github.com/KelompokTaniSindangSari/SensorKelembapanPhTanah_Kelompok_4 | Aktif, 19 Desember 2026 |
+| Video demonstrasi produk | https://www.youtube.com/watch?v=L8M1Mrzhoro | Aktif, 19 Desember 2026|
+| Video panduan penggunaan | https://www.youtube.com/watch?v=ikh0YlloQ6w | Aktif, 19 Desember 2026|
 | Artikel media massa | [URL] | [isi] |
 | Artikel ilmiah (opsional) | [URL jika tersedia] | [isi] |
 
-Buka setiap tautan dari jendela privat dan pastikan isinya sesuai. Kirim tautan logbook individu melalui formulir yang ditetapkan pengampu.
+
